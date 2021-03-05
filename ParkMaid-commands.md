@@ -1,4 +1,3 @@
-# ParkMaid commands
 ## Moderator commands
 |Command|Description|Example|
 |-------|-----------|-------|
